@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hola, soy María Belén
 
-<!--
-**meyrayo/meyrayo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería Informática (Ingeniería del Software) en la Universidad de Extremadura.
 
-Here are some ideas to get you started:
+## Proyectos en equipo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Proyecto | Qué es | Mi aportación |
+|---|---|---|
+| [El Hogar del Hobbit](https://github.com/meyrayo/Proyecto-GPS-26-27-GB04) | Tienda y comunidad online (Python, Flask, SQLite) | Cesta, compra simulada, stock, categorías, FAQs, pruebas y análisis con SonarCloud |
+| [Subsonic Festival](https://github.com/Daviiiidmtp/ASEE) | Aplicación web de un festival con microservicios | Microservicio de espacios (Java, Spring Boot) |
+| [Scalextric](https://github.com/cgzrrt/scalextric) | Videojuego de carreras (Godot, GDScript) | Circuitos, selección de circuito y modo de juego, clasificatoria |
+| [Escáner multiusos](https://github.com/cgzrrt/ProyectoOpenCV) | Escáner de fotos y texto (Python, OpenCV) | Selección manual de fotos, ventana común de ejecución y documentación |
+| [Redes](https://github.com/DSOLISDO-UEX/REDES-2425) | Comunicación entre estaciones (C++) | Protocolo maestro/esclavo y servicio con confirmaciones ACK/NACK |
+
+## Tecnologías
+
+**Lenguajes:** Java · Python · C++ · SQL · GDScript
+**Herramientas:** Git · GitHub Actions · SonarCloud · pytest · Godot
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/maria-belen-mu%C3%B1oz-ortiz-95947a1b8/) · mariabelenmunoz05@gmail.com
